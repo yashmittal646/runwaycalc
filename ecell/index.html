@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Runaway Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.png" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body class="dark-mode">
+    <div class="header">
+        <header class="header-content">
+            <a href="#" class="logo">
+                <img src="favicon.png" alt="Runaway calc Logo" class="logo-image">
+                <span class="logo-text">Runaway Calc</span>
+            </a>
+            <nav class="nav">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#about" class="nav-link">About</a>
+            </nav>
+            <a href="#contact" class="contact-button">
+                Contact Us
+            </a>
+            <div class="header-actions">
+                <div class="darkmode">
+                    <button class="darkmodetoggle" id="themeToggle">
+                        <img src="dark.png" class="darkimg">
+                        <img src="light2.png" class="lightimg">
+                    </button>
+                </div>
+
+                <button type="button" class="Menu-Button">
+                    <img src="Hamburger.svg" class="menu-icon light-ham">
+                    <img src="hamburger2.jpg" class="menu-icon dark-ham">
+                </button>
+            </div>
+
+
+
+        </header>
+    </div>
+    <section class="hero">
+        <div class="hero-content">
+
+            <p class="tag">Smart Runway Insights</p>
+
+            <h1>
+                Know Your <span>Financial Runway</span><br />
+                Before It’s Too Late
+            </h1>
+
+            <p class="subtitle">
+                Track your cash, understand your burn, and make smarter decisions
+                before your startup hits zero.
+            </p>
+
+            <a href="#calculator" class="primary-btn">
+                Get Started
+            </a>
+
+        </div>
+
+        <div class="graph-layout">
+            <img src="graph1.jpeg" class="card card1" />
+            <img src="graph2.jpeg" class="card card2" />
+            <img src="graph3.jpeg" class="card card3" />
+        </div>
+
+        <div class="calcsect" id="calculator">
+            <div class="calc-row">
+                <div class="input-row">
+                    <label>Total Cash</label>
+                    <div class="input-box">
+                        <span class="currency">₹</span>
+                        <input type="number" placeholder="Enter amount" id="cashInput">
+                    </div>
+                </div>
+
+                <div class="input-row">
+                    <label>Monthly Burn</label>
+                    <div class="input-box">
+                        <span class="currency">₹</span>
+                        <input type="number" placeholder="Enter amount" id="burnInput">
+                    </div>
+                </div>
+
+                <button class="calc-btn" id="calcBtn">
+                    Calculate Runway
+                </button>
+
+
+            </div>
+            <div class="result-box" id="resultBox">
+                <p id="resultText"></p>
+            </div>
+            <button class="save-btn" id="saveBtn" style="display: none;">
+                Save Me
+            </button>
+
+
+        </div>
+    </section>
+
+    <div class="footer">
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="left">
+                    <div class="footer-head">
+                        <div class="footer-tits">
+                            <img src="favicon.png" alt="RunwayCalc">
+                            <h3>RunwayCalc</h3>
+                        </div>
+                        <div class="footer-desc">
+                            <p>Seamless Learning for Brighter Futures.</p>
+                        </div>
+                        <div class="foot-img">
+                            <img src="instagram.svg" alt="instagram">
+                            <img src="twitter.svg" alt="Twitter">
+                            <img src="linkedin-copy.svg" alt="Linkedin">
+                            <img src="github.svg" alt="Github">
+                        </div>
+                    </div>
+                </div>
+                <div class="right">
+                    <div class="footer-prod">
+                        <h4>
+                            Products
+                        </h4>
+                        <a href="#overview">
+                            Overview
+                        </a>
+                        <a href="#solutions">
+                            Solutions
+                        </a>
+                        <a href="#Pricing">
+                            Pricing
+                        </a>
+                        <a href="Customers">
+                            Customers
+                        </a>
+                    </div>
+                    <div class="footer-comp">
+                        <h4>Company</h4>
+                        <a href="#about">
+                            About
+                        </a>
+                        <a href="#investors">
+                            Investor Relations
+                        </a>
+                        <a href="#jobs">
+                            Jobs
+                        </a>
+                        <a href="#press">Press</a><a href="#blog">
+                            Blog
+                        </a>
+                    </div>
+                    <div class="footer-support">
+                        <h4>Support</h4>
+                        <a href="#contact">
+                            Contact
+                        </a>
+                        <a href="#documents">
+                            Documentation
+                        </a>
+                        <a href="#chat">
+                            Chat</a>
+                        <a href="#faq">
+                            FAQ
+                        </a>
+                    </div>
+                    <div class="footer-legal">
+                        <h4>Legal</h4>
+                        <a href="#tos">
+                            Terms of Service
+                        </a>
+                        <a href="#pp">
+                            Privacy Policy
+                        </a>
+                        <a href="#cs">
+                            Cookie Settings
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+            <div class="footer-rights">
+                <p class="frp"> &copy; 2026-Present RunwayCalc. All Rights Reserved.</p>
+            </div>
+        </div>
+
+
+    </div>
+
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup-box">
+            <button class="close-btn" id="closePopup">✕</button>
+            <h3 id="popupTitle">Suggestions</h3>
+            <div id="popupContent"></div>
+        </div>
+    </div>
+
+    <a href="#" class="float-top">↑</a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
